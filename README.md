@@ -1,36 +1,39 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# QuoteFlow - Freelancer Business Management
 
-## Getting Started
+> From Quote to Payment in Minutes
 
-First, run the development server:
+QuoteFlow is an all-in-one platform for freelancers to create quotes, get approvals, generate contracts, and receive payments seamlessly.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## 🚀 Features
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+- **Lightning Fast Quote Creation** - Professional quotes in under 2 minutes
+- **One-Click Client Approval** - Mobile-optimized approval flow
+- **Auto-Generated Contracts** - Smart contract generation from approved quotes
+- **Integrated Payments** - Get paid faster with Stripe integration
+- **Client Management** - Organize and track all your client relationships
+- **Analytics Dashboard** - Track win rates, revenue, and profitability
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 🛠️ Tech Stack
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- **Frontend**: Next.js 14, TypeScript, Tailwind CSS
+- **UI Components**: Shadcn/ui
+- **Backend**: Supabase (Auth, Database, API)
+- **Payments**: Stripe
+- **Deployment**: Vercel
 
-## Learn More
+## 🏃‍♂️ Getting Started
 
-To learn more about Next.js, take a look at the following resources:
+### Prerequisites
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- Node.js 18+
+- npm or yarn
+- Supabase account
+- Stripe account (for payments)
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### Installation
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/yourusername/quoteflow.git
+   cd quoteflow
+   ```
